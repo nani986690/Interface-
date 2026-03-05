@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>LifeSaver – Offline First Aid Assistant</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#f5f9ff;
+color:#333;
+}
+
+section{
+padding:70px 10%;
+}
+
+h1,h2{
+margin-bottom:20px;
+}
+
+p{
+line-height:1.6;
+}
+
+/* HERO */
+
+.hero{
+display:flex;
+align-items:center;
+justify-content:space-between;
+flex-wrap:wrap;
+background:linear-gradient(120deg,#ff4d4d,#4da6ff);
+color:white;
+padding:100px 10%;
+}
+
+.hero-text{
+max-width:550px;
+}
+
+.hero h1{
+font-size:40px;
+}
+
+.hero p{
+margin:20px 0;
+}
+
+.buttons{
+margin-top:20px;
+}
+
+.btn{
+padding:12px 22px;
+margin-right:10px;
+border:none;
+border-radius:5px;
+font-size:16px;
+cursor:pointer;
+}
+
+.btn-primary{
+background:white;
+color:#ff4d4d;
+}
+
+.btn-secondary{
+background:transparent;
+border:2px solid white;
+color:white;
+}
+
+.hero img{
+width:320px;
+}
+
+/* SECTION TITLES */
+
+.section-title{
+text-align:center;
+margin-bottom:40px;
+}
+
+/* CARDS */
+
+.card-container{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:20px;
+}
+
+.card{
+background:white;
+padding:25px;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.08);
+text-align:center;
+}
+
+/* FEATURES */
+
+.feature{
+display:flex;
+flex-wrap:wrap;
+gap:30px;
+margin-top:40px;
+}
+
+.feature-box{
+flex:1;
+min-width:250px;
+background:white;
+padding:25px;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.08);
+}
+
+/* CHECKLIST */
+
+.checklist{
+max-width:600px;
+margin:auto;
+}
+
+.checklist p{
+margin:10px 0;
+}
+
+/* TARGET USERS */
+
+.users{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+gap:20px;
+text-align:center;
+}
+
+/* FOOTER */
+
+footer{
+background:#111;
+color:white;
+text-align:center;
+padding:40px 10%;
+}
+
+footer p{
+margin:10px 0;
+}
+
+@media(max-width:768px){
+
+.hero{
+flex-direction:column;
+text-align:center;
+}
+
+.hero img{
+margin-top:30px;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- HERO -->
+
+<section class="hero">
+
+<div class="hero-text">
+
+<h1>LifeSaver – Offline First Aid Assistant</h1>
+
+<h3>Emergency Help Without Internet</h3>
+
+<p>
+LifeSaver is an offline emergency first aid mobile application designed
+to guide people step-by-step during critical situations,
+especially in rural and low-network areas.
+</p>
+
+<div class="buttons">
+<button class="btn btn-primary">Download App</button>
+<button class="btn btn-secondary">Learn More</button>
+</div>
+
+</div>
+
+<img src="https://cdn-icons-png.flaticon.com/512/2966/2966481.png" alt="App Mockup">
+
+</section>
+
+<!-- PROBLEM -->
+
+<section>
+
+<h2 class="section-title">The Problem</h2>
+
+<p style="text-align:center;max-width:800px;margin:auto;">
+In emergency situations such as road accidents, burns, choking, fainting,
+and heart attacks, people often panic and do not know what to do immediately.
+Internet access may not be available in rural areas, highways, or disaster zones.
+Immediate guidance during the first few minutes can save lives.
+</p>
+
+</section>
+
+<!-- SOLUTION -->
+
+<section>
+
+<h2 class="section-title">Our Solution</h2>
+
+<p style="text-align:center;margin-bottom:40px;">
+LifeSaver is a fully offline first aid assistant that provides instant,
+step-by-step guidance without requiring internet access.
+</p>
+
+<div class="card-container">
+
+<div class="card">Works Completely Offline</div>
+<div class="card">Step-by-Step Instructions</div>
+<div class="card">Voice Guidance Support</div>
+<div class="card">Emergency SOS Button</div>
+<div class="card">Visual Learning Illustrations</div>
+<div class="card">Multi-language Support</div>
+
+</div>
+
+</section>
+
+<!-- EMERGENCY -->
+
+<section>
+
+<h2 class="section-title">Emergency Help Covers</h2>
+
+<div class="card-container">
+
+<div class="card">🔥 Burns</div>
+<div class="card">🩸 Bleeding</div>
+<div class="card">🦴 Fractures</div>
+<div class="card">😮 Choking</div>
+<div class="card">❤️ Heart Attack</div>
+<div class="card">🐍 Snake Bite</div>
+<div class="card">😵 Fainting</div>
+<div class="card">🫀 CPR Guide</div>
+
+</div>
+
+</section>
+
+<!-- FEATURES -->
+
+<section>
+
+<h2 class="section-title">Key Features</h2>
+
+<div class="feature">
+
+<div class="feature-box">
+<h3>Step-by-Step Guidance</h3>
+<p>
+Clear instructions explaining what to do,
+what NOT to do,
+and when to call an ambulance.
+</p>
+</div>
+
+<div class="feature-box">
+<h3>Voice Mode</h3>
+<p>
+Read-aloud instructions help users
+follow steps easily during panic situations.
+</p>
+</div>
+
+<div class="feature-box">
+<h3>Quick SOS Button</h3>
+<p>
+Direct call to emergency numbers such as
+<strong>108 in India</strong>.
+Location sharing when network is available.
+</p>
+</div>
+
+<div class="feature-box">
+<h3>Visual Learning Mode</h3>
+<p>
+CPR position guide,
+recovery position,
+and bandaging techniques with illustrations.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- UNIQUE -->
+
+<section>
+
+<h2 class="section-title">Why LifeSaver is Unique</h2>
+
+<div class="checklist">
+
+<p>✔ Works without internet</p>
+<p>✔ Rural-friendly</p>
+<p>✔ Disaster-ready</p>
+<p>✔ Simple interface</p>
+<p>✔ Life-saving support in the first 5 minutes (Golden Period)</p>
+
+</div>
+
+</section>
+
+<!-- USERS -->
+
+<section>
+
+<h2 class="section-title">Target Users</h2>
+
+<div class="users">
+
+<div class="card">Students</div>
+<div class="card">Teachers</div>
+<div class="card">Parents</div>
+<div class="card">Drivers</div>
+<div class="card">Rural Communities</div>
+<div class="card">Disaster Volunteers</div>
+
+</div>
+
+</section>
+
+<!-- IMPACT -->
+
+<section>
+
+<h2 class="section-title">Our Impact</h2>
+
+<p style="text-align:center;max-width:800px;margin:auto;">
+LifeSaver aims to reduce panic and provide immediate life-saving guidance
+during the first five minutes of an emergency — the golden period where
+correct action can make the difference between life and death.
+</p>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+<h3>LifeSaver – Offline First Aid Assistant</h3>
+
+<p>About the Project</p>
+
+<p>Contact: lifesaverproject@email.com</p>
+
+<p>Follow us on Social Media</p>
+
+<p style="opacity:0.7;font-size:14px;margin-top:20px;">
+Emergency Disclaimer: This app provides first aid guidance
+and does not replace professional medical services.
+</p>
+
+</footer>
+
+</body>
+</html>
